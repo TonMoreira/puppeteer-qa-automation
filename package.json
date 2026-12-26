@@ -1,0 +1,28 @@
+{
+  "name": "puppeteer-qa-automation",
+  "version": "1.0.0",
+  "description": "Automação de fluxos de validação e testes ponta a ponta com Puppeteer, captura de evidências e geração de relatórios JSON e HTML.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:visible": "node src/index.js --visible",
+    "check": "node --check src/config.js && node --check src/reporter.js && node --check src/scenarios.js && node --check src/index.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "automation",
+    "qa",
+    "testing",
+    "nodejs",
+    "e2e",
+    "reporting"
+  ],
+  "author": "Ewerton Moreira",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
